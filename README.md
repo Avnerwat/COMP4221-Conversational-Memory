@@ -4,7 +4,7 @@ WAT KING KI · COMP4221 · Fall 2026
 
 The primary comparison uses Qwen3-4B and 256 tokens. Resolved records matched 7/160 revised sets versus 8/160 for the summary. Both performed poorly. See the paired intervals in results.txt.
 
-[Download the complete code and prediction logs](COMP4221_Code.zip) | [Presentation (3:57)](Presentation.mp4) | [Captions](captions.srt)
+[Download the complete code and prediction logs](COMP4221_Code.zip) | [Presentation (4:40)](Presentation.mp4)
 
 Extract COMP4221_Code.zip before running the analysis. The individual scripts here are for browsing. The ZIP includes the required final and logs folders.
 
