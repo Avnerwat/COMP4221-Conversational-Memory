@@ -1,0 +1,1009 @@
+family,variant,method,extraction_correct,memory,readback,answer,gold
+40,0,summary,True,You are looking for a red backpack with a minimum capacity of 30 liters and a price limit of $700. These are the current confirmed shopping constraints.,"2023,red,30000000000000000","A,C",['C']
+40,0,resolved,True,"Turn 1 | price = 700
+Turn 2 | color = red
+Turn 3 | capacity = 30","700,red,30","A,C,D",['C']
+40,0,unresolved,True,"Turn 1 | price = 700
+Turn 2 | color = red
+Turn 3 | capacity = 30","700,red,30","A,C,D",['C']
+40,0,bm25,True,"User: I need a backpack. My price limit is $700.
+User: Required color is red.
+User: Minimum capacity is 30 liters.
+Assistant: For pockets, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For logos, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For handles, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For buckles, check the guide for repair and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For handles, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For seams, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For straps, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.","2023,red,30","A,C",['C']
+40,0,recent,True,"Assistant: For handles, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how repair works for the buckles? I am curious about this detail, but it will not affect my choice.
+Assistant: For buckles, check the guide for repair and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how shipping works for the handles? I am curious about this detail, but it will not affect my choice.
+Assistant: For handles, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how replacement works for the seams? I am curious about this detail, but it will not affect my choice.
+Assistant: For seams, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how replacement works for the straps? I am curious about this detail, but it will not affect my choice.
+Assistant: For straps, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.","0,unknown,0","A,C,D",['C']
+40,0,oracle,True,"Turn 1 | price = 700
+Turn 2 | color = red
+Turn 3 | capacity = 30","700,red,30","A,C,D",['C']
+40,0,oracle_raw,True,"Turn 1 | price = 700
+Turn 2 | color = red
+Turn 3 | capacity = 30","700,red,30","A,C,D",['C']
+40,1,summary,True,"You are looking for a red backpack with a minimum capacity of 30 liters and a price limit of $700. Your current constraints are: required color is red, minimum capacity is 30 liters, and maximum price is $700. These are the confirmed shopping constraints.","2023,red,30700","A,C",[]
+40,1,resolved,True,"Turn 2 | color = red
+Turn 3 | capacity = 30
+Turn 52 | price = 400","200,red,30","A,C",[]
+40,1,unresolved,True,"Turn 1 | price = 700
+Turn 2 | color = red
+Turn 3 | capacity = 30
+Turn 52 | price = 400","700,red,30","A,D",[]
+40,1,bm25,True,"User: I need a backpack. My price limit is $700.
+User: Required color is red.
+User: Minimum capacity is 30 liters.
+Assistant: For pockets, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For logos, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For handles, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For buckles, check the guide for repair and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For handles, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For seams, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For straps, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.","2023,red,30","A,C",[]
+40,1,recent,True,"Assistant: For handles, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how repair works for the buckles? I am curious about this detail, but it will not affect my choice.
+Assistant: For buckles, check the guide for repair and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how shipping works for the handles? I am curious about this detail, but it will not affect my choice.
+Assistant: For handles, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how replacement works for the seams? I am curious about this detail, but it will not affect my choice.
+Assistant: For seams, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how replacement works for the straps? I am curious about this detail, but it will not affect my choice.
+Assistant: For straps, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.","0,unknown,0","A,C,D",[]
+40,1,oracle,True,"Turn 2 | color = red
+Turn 3 | capacity = 30
+Turn 52 | price = 400","200,red,30","A,C",[]
+40,1,oracle_raw,True,"Turn 1 | price = 700
+Turn 2 | color = red
+Turn 3 | capacity = 30
+Turn 52 | price = 400","700,red,30","A,D",[]
+40,2,summary,True,"You are looking for a red backpack with a minimum capacity of 30 liters and a price limit of $700. Your current constraints are: required color is red, minimum capacity is 30 liters, and maximum price is $700. No other values have been superseded.","2023,red,30700","A,C",[]
+40,2,resolved,True,"Turn 2 | color = red
+Turn 3 | capacity = 30
+Turn 52 | price = 400","200,red,30","A,C",[]
+40,2,unresolved,True,"Turn 1 | price = 700
+Turn 2 | color = red
+Turn 3 | capacity = 30
+Turn 52 | price = 400","700,red,30","A,D",[]
+40,2,bm25,True,"User: I need a backpack. My price limit is $700.
+User: Required color is red.
+User: Minimum capacity is 30 liters.
+Assistant: For pockets, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For logos, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For handles, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For buckles, check the guide for repair and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For handles, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For seams, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For straps, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.","2023,red,30","A,C",[]
+40,2,recent,True,"Assistant: For handles, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how repair works for the buckles? I am curious about this detail, but it will not affect my choice.
+Assistant: For buckles, check the guide for repair and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how shipping works for the handles? I am curious about this detail, but it will not affect my choice.
+Assistant: For handles, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how replacement works for the seams? I am curious about this detail, but it will not affect my choice.
+Assistant: For seams, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how replacement works for the straps? I am curious about this detail, but it will not affect my choice.
+Assistant: For straps, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.","0,unknown,0","A,C,D",[]
+40,2,oracle,True,"Turn 2 | color = red
+Turn 3 | capacity = 30
+Turn 52 | price = 400","200,red,30","A,C",[]
+40,2,oracle_raw,True,"Turn 1 | price = 700
+Turn 2 | color = red
+Turn 3 | capacity = 30
+Turn 52 | price = 400","20,red,30","A,D",[]
+48,0,summary,True,You are looking for a red backpack with a minimum capacity of 15 liters and a price limit of $1000. These are the current confirmed shopping constraints.,"2000,red,15000","A,C","['A', 'C']"
+48,0,resolved,True,"Turn 1 | price = 1000
+Turn 2 | color = red
+Turn 3 | capacity = 15","1000,red,15","A,C","['A', 'C']"
+48,0,unresolved,True,"Turn 1 | price = 1000
+Turn 2 | color = red
+Turn 3 | capacity = 15","1000,red,15","A,C","['A', 'C']"
+48,0,bm25,True,"User: I need a backpack. My price limit is $1000.
+User: Required color is red.
+User: Minimum capacity is 15 liters.
+Assistant: For zippers, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For logos, check the guide for inspection and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For zippers, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For straps, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For handles, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For seams, check the guide for inspection and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For linings, check the guide for storage and ask the shop for details. Different brands may use different materials and offer different services.","1000,red,15","A,C","['A', 'C']"
+48,0,recent,True,"User: Thanks for the explanation.
+User: Can you explain how shipping works for the straps? I am curious about this detail, but it will not affect my choice.
+Assistant: For straps, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how shipping works for the handles? I am curious about this detail, but it will not affect my choice.
+Assistant: For handles, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how inspection works for the seams? I am curious about this detail, but it will not affect my choice.
+Assistant: For seams, check the guide for inspection and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how storage works for the linings? I am curious about this detail, but it will not affect my choice.
+Assistant: For linings, check the guide for storage and ask the shop for details. Different brands may use different materials and offer different services.","0,unknown,0","A,C,D","['A', 'C']"
+48,0,oracle,True,"Turn 1 | price = 1000
+Turn 2 | color = red
+Turn 3 | capacity = 15","1000,red,15","A,C","['A', 'C']"
+48,0,oracle_raw,True,"Turn 1 | price = 1000
+Turn 2 | color = red
+Turn 3 | capacity = 15","1000,red,15","A,C","['A', 'C']"
+48,1,summary,True,You are looking for a red backpack with a minimum capacity of 15 liters and a price limit of $1000. These are the current confirmed shopping constraints.,"2000,red,15000","A,C",['A']
+48,1,resolved,True,"Turn 2 | color = red
+Turn 3 | capacity = 15
+Turn 60 | price = 800","200,red,150000000000000000","A,C",['A']
+48,1,unresolved,True,"Turn 1 | price = 1000
+Turn 2 | color = red
+Turn 3 | capacity = 15
+Turn 60 | price = 800","1000,red,15","A,C,D",['A']
+48,1,bm25,True,"User: I need a backpack. My price limit is $1000.
+User: Required color is red.
+User: Minimum capacity is 15 liters.
+Assistant: For zippers, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For logos, check the guide for inspection and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For zippers, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For straps, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For handles, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For seams, check the guide for inspection and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For linings, check the guide for storage and ask the shop for details. Different brands may use different materials and offer different services.","1000,red,15","A,C",['A']
+48,1,recent,True,"User: Thanks for the explanation.
+User: Can you explain how shipping works for the straps? I am curious about this detail, but it will not affect my choice.
+Assistant: For straps, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how shipping works for the handles? I am curious about this detail, but it will not affect my choice.
+Assistant: For handles, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how inspection works for the seams? I am curious about this detail, but it will not affect my choice.
+Assistant: For seams, check the guide for inspection and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how storage works for the linings? I am curious about this detail, but it will not affect my choice.
+Assistant: For linings, check the guide for storage and ask the shop for details. Different brands may use different materials and offer different services.","0,unknown,0","A,C,D",['A']
+48,1,oracle,True,"Turn 2 | color = red
+Turn 3 | capacity = 15
+Turn 60 | price = 800","200,red,150000000000000000","A,C",['A']
+48,1,oracle_raw,True,"Turn 1 | price = 1000
+Turn 2 | color = red
+Turn 3 | capacity = 15
+Turn 60 | price = 800","1000,red,15","A,C,D",['A']
+48,2,summary,False,"You are looking for a red backpack with a minimum capacity of 15 liters and a price limit of $1000. Your current confirmed constraints are: required color is red, minimum capacity is 15 liters, and maximum price is $1000.","2023,red,1500","A,C",['A']
+48,2,resolved,False,"Turn 2 | color = red
+Turn 3 | capacity = 15
+Turn 71 | price = 1000","2000,red,15000000000000000","A,C",['A']
+48,2,unresolved,False,"Turn 1 | price = 1000
+Turn 2 | color = red
+Turn 3 | capacity = 15
+Turn 60 | price = 800
+Turn 71 | price = 1000","1000,red,15","A,C,D",['A']
+48,2,bm25,False,"User: I need a backpack. My price limit is $1000.
+User: Required color is red.
+User: Minimum capacity is 15 liters.
+Assistant: For zippers, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For logos, check the guide for inspection and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For zippers, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+User: I once had a limit of $1000.
+Assistant: For straps, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For handles, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For seams, check the guide for inspection and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For linings, check the guide for storage and ask the shop for details. Different brands may use different materials and offer different services.","1000,red,15","A,C",['A']
+48,2,recent,False,"User: I once had a limit of $1000.
+User: Can you explain how shipping works for the straps? I am curious about this detail, but it will not affect my choice.
+Assistant: For straps, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how shipping works for the handles? I am curious about this detail, but it will not affect my choice.
+Assistant: For handles, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how inspection works for the seams? I am curious about this detail, but it will not affect my choice.
+Assistant: For seams, check the guide for inspection and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how storage works for the linings? I am curious about this detail, but it will not affect my choice.
+Assistant: For linings, check the guide for storage and ask the shop for details. Different brands may use different materials and offer different services.","0,unknown,0","A,C,D",['A']
+48,2,oracle,False,"Turn 2 | color = red
+Turn 3 | capacity = 15
+Turn 60 | price = 800","200,red,150000000000000000","A,C",['A']
+48,2,oracle_raw,False,"Turn 1 | price = 1000
+Turn 2 | color = red
+Turn 3 | capacity = 15
+Turn 60 | price = 800","1000,red,15","A,C,D",['A']
+56,0,summary,True,"You are looking for a backpack with a price limit of $900, a required color of green, and a minimum capacity of 25 liters. These are the current confirmed shopping constraints. No other values have been specified or replaced.","25,green,900","C,G","['C', 'G']"
+56,0,resolved,True,"Turn 1 | price = 900
+Turn 2 | color = green
+Turn 3 | capacity = 25","25,green,900","C,G","['C', 'G']"
+56,0,unresolved,True,"Turn 1 | price = 900
+Turn 2 | color = green
+Turn 3 | capacity = 25","25,green,900","C,G","['C', 'G']"
+56,0,bm25,True,"User: I need a backpack. My price limit is $900.
+User: Required color is green.
+User: Minimum capacity is 25 liters.
+Assistant: For logos, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For logos, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For logos, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For logos, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For zippers, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For handles, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For buckles, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.","900,green,25","C,G","['C', 'G']"
+56,0,recent,True,"Assistant: For logos, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how replacement works for the logos? I am curious about this detail, but it will not affect my choice.
+Assistant: For logos, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how maintenance works for the zippers? I am curious about this detail, but it will not affect my choice.
+Assistant: For zippers, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how shipping works for the handles? I am curious about this detail, but it will not affect my choice.
+Assistant: For handles, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how replacement works for the buckles? I am curious about this detail, but it will not affect my choice.
+Assistant: For buckles, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.","123456789,unknown,000000000000","A,C,D,F,G","['C', 'G']"
+56,0,oracle,True,"Turn 1 | price = 900
+Turn 2 | color = green
+Turn 3 | capacity = 25","25,green,900","C,G","['C', 'G']"
+56,0,oracle_raw,True,"Turn 1 | price = 900
+Turn 2 | color = green
+Turn 3 | capacity = 25","1,green,25","C,G","['C', 'G']"
+56,1,summary,True,"You are looking for a backpack with a price limit of $500, a required color of green, and a minimum capacity of 25 liters. These are the current confirmed shopping constraints.","25,green,500","C,G",[]
+56,1,resolved,True,"Turn 2 | color = green
+Turn 3 | capacity = 25
+Turn 24 | price = 500","25,green,500","A,C,G",[]
+56,1,unresolved,True,"Turn 1 | price = 900
+Turn 2 | color = green
+Turn 3 | capacity = 25
+Turn 24 | price = 500","25,green,500","A,C,G",[]
+56,1,bm25,True,"User: I need a backpack. My price limit is $900.
+User: Required color is green.
+User: Minimum capacity is 25 liters.
+Assistant: For logos, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For logos, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For logos, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For logos, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For zippers, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For handles, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For buckles, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.","25,green,900","C,G",[]
+56,1,recent,True,"Assistant: For logos, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how replacement works for the logos? I am curious about this detail, but it will not affect my choice.
+Assistant: For logos, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how maintenance works for the zippers? I am curious about this detail, but it will not affect my choice.
+Assistant: For zippers, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how shipping works for the handles? I am curious about this detail, but it will not affect my choice.
+Assistant: For handles, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how replacement works for the buckles? I am curious about this detail, but it will not affect my choice.
+Assistant: For buckles, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.","1,unknown,0","A,C,D,F,G",[]
+56,1,oracle,True,"Turn 2 | color = green
+Turn 3 | capacity = 25
+Turn 24 | price = 500","25,green,500","A,C,G",[]
+56,1,oracle_raw,True,"Turn 1 | price = 900
+Turn 2 | color = green
+Turn 3 | capacity = 25
+Turn 24 | price = 500","25,green,500","A,C,G",[]
+56,2,summary,False,"You are looking for a backpack with a price limit of $500, a required color of green, and a minimum capacity of 25 liters. These are the current confirmed shopping constraints.","25,green,500","C,G",[]
+56,2,resolved,False,"Turn 2 | color = green
+Turn 3 | capacity = 25
+Turn 35 | price = 900","25,green,900","C,G",[]
+56,2,unresolved,False,"Turn 1 | price = 900
+Turn 2 | color = green
+Turn 3 | capacity = 25
+Turn 24 | price = 500
+Turn 35 | price = 900","1,green,25","C,G",[]
+56,2,bm25,False,"User: I need a backpack. My price limit is $900.
+User: Required color is green.
+User: Minimum capacity is 25 liters.
+User: I once had a limit of $900.
+Assistant: For logos, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For logos, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For logos, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For logos, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For zippers, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For handles, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For buckles, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.","25,green,900","C,G",[]
+56,2,recent,False,"Assistant: For logos, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how replacement works for the logos? I am curious about this detail, but it will not affect my choice.
+Assistant: For logos, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how maintenance works for the zippers? I am curious about this detail, but it will not affect my choice.
+Assistant: For zippers, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how shipping works for the handles? I am curious about this detail, but it will not affect my choice.
+Assistant: For handles, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how replacement works for the buckles? I am curious about this detail, but it will not affect my choice.
+Assistant: For buckles, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.","1,unknown,0","A,C,D,F,G",[]
+56,2,oracle,False,"Turn 2 | color = green
+Turn 3 | capacity = 25
+Turn 24 | price = 500","25,green,500","A,C,G",[]
+56,2,oracle_raw,False,"Turn 1 | price = 900
+Turn 2 | color = green
+Turn 3 | capacity = 25
+Turn 24 | price = 500","25,green,500","A,C,G",[]
+64,0,summary,True,"You are looking for a backpack with a price limit of $900, a required color of blue, and a minimum capacity of 30 liters. All other details you inquired about do not affect your choice. The focus remains on meeting the specified constraints of budget, color, and capacity.","200,blue,30",C,['C']
+64,0,resolved,True,"Turn 1 | price = 900
+Turn 2 | color = blue
+Turn 3 | capacity = 30","1,blue,30","C,D",['C']
+64,0,unresolved,True,"Turn 1 | price = 900
+Turn 2 | color = blue
+Turn 3 | capacity = 30","1,blue,30","C,D",['C']
+64,0,bm25,True,"User: I need a backpack. My price limit is $900.
+User: Required color is blue.
+User: Minimum capacity is 30 liters.
+Assistant: For zippers, check the guide for inspection and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For zippers, check the guide for storage and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For buckles, check the guide for repair and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For seams, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For pockets, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For seams, check the guide for inspection and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For logos, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.","1000,blue,30","C,D",['C']
+64,0,recent,True,"Assistant: For buckles, check the guide for repair and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how shipping works for the seams? I am curious about this detail, but it will not affect my choice.
+Assistant: For seams, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how maintenance works for the pockets? I am curious about this detail, but it will not affect my choice.
+Assistant: For pockets, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how inspection works for the seams? I am curious about this detail, but it will not affect my choice.
+Assistant: For seams, check the guide for inspection and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how shipping works for the logos? I am curious about this detail, but it will not affect my choice.
+Assistant: For logos, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.","0,unknown,0","A,C,E",['C']
+64,0,oracle,True,"Turn 1 | price = 900
+Turn 2 | color = blue
+Turn 3 | capacity = 30","200,blue,30","C,D",['C']
+64,0,oracle_raw,True,"Turn 1 | price = 900
+Turn 2 | color = blue
+Turn 3 | capacity = 30","200,blue,30","C,D",['C']
+64,1,summary,True,"You are looking for a backpack with a price limit of $700, a required color of blue, and a minimum capacity of 30 liters. These are the current confirmed shopping constraints. No other values have been specified or replaced.","700,blue,30","C,D",[]
+64,1,resolved,True,"Turn 2 | color = blue
+Turn 3 | capacity = 30
+Turn 62 | price = 700","200,blue,300000000000000000","A,C,D",[]
+64,1,unresolved,True,"Turn 1 | price = 900
+Turn 2 | color = blue
+Turn 3 | capacity = 30
+Turn 62 | price = 700","200,blue,30","A,C,E",[]
+64,1,bm25,True,"User: I need a backpack. My price limit is $900.
+User: Required color is blue.
+User: Minimum capacity is 30 liters.
+Assistant: For zippers, check the guide for inspection and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For zippers, check the guide for storage and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For buckles, check the guide for repair and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For seams, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For pockets, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For seams, check the guide for inspection and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For logos, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.","123456789,blue,300000000000","C,D",[]
+64,1,recent,True,"Assistant: For buckles, check the guide for repair and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how shipping works for the seams? I am curious about this detail, but it will not affect my choice.
+Assistant: For seams, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how maintenance works for the pockets? I am curious about this detail, but it will not affect my choice.
+Assistant: For pockets, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how inspection works for the seams? I am curious about this detail, but it will not affect my choice.
+Assistant: For seams, check the guide for inspection and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how shipping works for the logos? I am curious about this detail, but it will not affect my choice.
+Assistant: For logos, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.","0,unknown,0","A,C,E",[]
+64,1,oracle,True,"Turn 2 | color = blue
+Turn 3 | capacity = 30
+Turn 62 | price = 700","200,blue,300000000000000000","A,C,D",[]
+64,1,oracle_raw,True,"Turn 1 | price = 900
+Turn 2 | color = blue
+Turn 3 | capacity = 30
+Turn 62 | price = 700","200,blue,30","A,C,E",[]
+64,2,summary,False,"You are looking for a backpack with a price limit of $700, a required color of blue, and a minimum capacity of 30 liters. These are the current confirmed shopping constraints. No other values have been specified or replaced.","700,blue,30","C,D",[]
+64,2,resolved,False,"Turn 2 | color = blue
+Turn 3 | capacity = 30
+Turn 75 | price = 900","200,blue,300000000000000000","C,D",[]
+64,2,unresolved,False,"Turn 1 | price = 900
+Turn 2 | color = blue
+Turn 3 | capacity = 30
+Turn 62 | price = 700
+Turn 75 | price = 900","1,blue,30","C,E",[]
+64,2,bm25,False,"User: I need a backpack. My price limit is $900.
+User: Required color is blue.
+User: Minimum capacity is 30 liters.
+User: I once had a limit of $900.
+Assistant: For zippers, check the guide for inspection and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For zippers, check the guide for storage and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For buckles, check the guide for repair and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For seams, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For pockets, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For seams, check the guide for inspection and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For logos, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.","123456789,blue,300000000000","C,D",[]
+64,2,recent,False,"Assistant: For buckles, check the guide for repair and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how shipping works for the seams? I am curious about this detail, but it will not affect my choice.
+Assistant: For seams, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how maintenance works for the pockets? I am curious about this detail, but it will not affect my choice.
+Assistant: For pockets, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how inspection works for the seams? I am curious about this detail, but it will not affect my choice.
+Assistant: For seams, check the guide for inspection and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how shipping works for the logos? I am curious about this detail, but it will not affect my choice.
+Assistant: For logos, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.","0,unknown,0","A,C,E",[]
+64,2,oracle,False,"Turn 2 | color = blue
+Turn 3 | capacity = 30
+Turn 62 | price = 700","200,blue,300000000000000000","A,C,D",[]
+64,2,oracle_raw,False,"Turn 1 | price = 900
+Turn 2 | color = blue
+Turn 3 | capacity = 30
+Turn 62 | price = 700","200,blue,30","A,C,D,E",[]
+72,0,summary,True,"You are looking for a backpack with a red color, a minimum capacity of 30 liters, and a price limit of $800. These are the current confirmed shopping constraints.","2023,red,30000000000000000","B,D,G,H","['B', 'D', 'H']"
+72,0,resolved,True,"Turn 1 | price = 800
+Turn 2 | color = red
+Turn 3 | capacity = 30","200,red,30","A,C,G,H","['B', 'D', 'H']"
+72,0,unresolved,True,"Turn 1 | price = 800
+Turn 2 | color = red
+Turn 3 | capacity = 30","200,red,30","D,G,H","['B', 'D', 'H']"
+72,0,bm25,True,"User: I need a backpack. My price limit is $800.
+User: Required color is red.
+User: Minimum capacity is 30 liters.
+Assistant: For linings, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For seams, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For zippers, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For pockets, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For logos, check the guide for repair and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For zippers, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For logos, check the guide for cleaning and ask the shop for details. Different brands may use different materials and offer different services.","123456789,red,30","B,D,F,G,H","['B', 'D', 'H']"
+72,0,recent,True,"Assistant: For zippers, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how replacement works for the pockets? I am curious about this detail, but it will not affect my choice.
+Assistant: For pockets, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how repair works for the logos? I am curious about this detail, but it will not affect my choice.
+Assistant: For logos, check the guide for repair and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how replacement works for the zippers? I am curious about this detail, but it will not affect my choice.
+Assistant: For zippers, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how cleaning works for the logos? I am curious about this detail, but it will not affect my choice.
+Assistant: For logos, check the guide for cleaning and ask the shop for details. Different brands may use different materials and offer different services.","0,unknown,0","A,B,F,G,H","['B', 'D', 'H']"
+72,0,oracle,True,"Turn 1 | price = 800
+Turn 2 | color = red
+Turn 3 | capacity = 30","200,red,30","D,G,H","['B', 'D', 'H']"
+72,0,oracle_raw,True,"Turn 1 | price = 800
+Turn 2 | color = red
+Turn 3 | capacity = 30","200,red,30","D,G,H","['B', 'D', 'H']"
+72,1,summary,True,You are looking for a red backpack with a minimum capacity of 30 liters and a price limit of $600. These are the current confirmed shopping constraints.,"200,red,30","B,D,F,G",['B']
+72,1,resolved,True,"Turn 2 | color = red
+Turn 3 | capacity = 30
+Turn 36 | price = 600","200,red,300000000000000000","D,G,H",['B']
+72,1,unresolved,True,"Turn 1 | price = 800
+Turn 2 | color = red
+Turn 3 | capacity = 30
+Turn 36 | price = 600","200,red,30","A,C,G,H",['B']
+72,1,bm25,True,"User: I need a backpack. My price limit is $800.
+User: Required color is red.
+User: Minimum capacity is 30 liters.
+Assistant: For linings, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For seams, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For zippers, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For pockets, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For logos, check the guide for repair and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For zippers, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For logos, check the guide for cleaning and ask the shop for details. Different brands may use different materials and offer different services.","200,red,30","B,D,H",['B']
+72,1,recent,True,"Assistant: For zippers, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how replacement works for the pockets? I am curious about this detail, but it will not affect my choice.
+Assistant: For pockets, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how repair works for the logos? I am curious about this detail, but it will not affect my choice.
+Assistant: For logos, check the guide for repair and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how replacement works for the zippers? I am curious about this detail, but it will not affect my choice.
+Assistant: For zippers, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how cleaning works for the logos? I am curious about this detail, but it will not affect my choice.
+Assistant: For logos, check the guide for cleaning and ask the shop for details. Different brands may use different materials and offer different services.","0,unknown,0","A,B,F,G,H",['B']
+72,1,oracle,True,"Turn 2 | color = red
+Turn 3 | capacity = 30
+Turn 36 | price = 600","200,red,300000000000000000","D,G,H",['B']
+72,1,oracle_raw,True,"Turn 1 | price = 800
+Turn 2 | color = red
+Turn 3 | capacity = 30
+Turn 36 | price = 600","200,red,30","A,C,G,H",['B']
+72,2,summary,True,"You are looking for a backpack with a red color, a minimum capacity of 30 liters, and a price limit of $600. These are the current confirmed shopping constraints.","200,red,300000","B,D,F,G",['B']
+72,2,resolved,True,"Turn 2 | color = red
+Turn 3 | capacity = 30
+Turn 36 | price = 600","200,red,300000000000000000","D,G,H",['B']
+72,2,unresolved,True,"Turn 1 | price = 800
+Turn 2 | color = red
+Turn 3 | capacity = 30
+Turn 36 | price = 600","200,red,30","A,C,G,H",['B']
+72,2,bm25,True,"User: I need a backpack. My price limit is $800.
+User: Required color is red.
+User: Minimum capacity is 30 liters.
+Assistant: For linings, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For seams, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For zippers, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For pockets, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For logos, check the guide for repair and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For zippers, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For logos, check the guide for cleaning and ask the shop for details. Different brands may use different materials and offer different services.","200,red,30","B,D,H",['B']
+72,2,recent,True,"Assistant: For zippers, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how replacement works for the pockets? I am curious about this detail, but it will not affect my choice.
+Assistant: For pockets, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how repair works for the logos? I am curious about this detail, but it will not affect my choice.
+Assistant: For logos, check the guide for repair and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how replacement works for the zippers? I am curious about this detail, but it will not affect my choice.
+Assistant: For zippers, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how cleaning works for the logos? I am curious about this detail, but it will not affect my choice.
+Assistant: For logos, check the guide for cleaning and ask the shop for details. Different brands may use different materials and offer different services.","0,unknown,0","A,B,F,G,H",['B']
+72,2,oracle,True,"Turn 2 | color = red
+Turn 3 | capacity = 30
+Turn 36 | price = 600","200,red,300000000000000000","D,G,H",['B']
+72,2,oracle_raw,True,"Turn 1 | price = 800
+Turn 2 | color = red
+Turn 3 | capacity = 30
+Turn 36 | price = 600","200,red,30","A,C,G,H",['B']
+80,0,summary,True,"You are looking for a backpack with a price limit of $700, a required color of black, and a minimum capacity of 30 liters. These are the current confirmed shopping constraints. No other values have been specified or replaced.","700,black,30","A,E,G",['A']
+80,0,resolved,True,"Turn 1 | price = 700
+Turn 2 | color = black
+Turn 3 | capacity = 30","200,black,30","A,C,E,G",['A']
+80,0,unresolved,True,"Turn 1 | price = 700
+Turn 2 | color = black
+Turn 3 | capacity = 30","700,black,30","A,C,E,G",['A']
+80,0,bm25,True,"User: I need a backpack. My price limit is $700.
+User: Required color is black.
+User: Minimum capacity is 30 liters.
+Assistant: For zippers, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For handles, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For seams, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For straps, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For linings, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For linings, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For pockets, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.","200,black,30","A,E,F,G",['A']
+80,0,recent,True,"Assistant: For seams, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how replacement works for the straps? I am curious about this detail, but it will not affect my choice.
+Assistant: For straps, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how replacement works for the linings? I am curious about this detail, but it will not affect my choice.
+Assistant: For linings, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how replacement works for the linings? I am curious about this detail, but it will not affect my choice.
+Assistant: For linings, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how maintenance works for the pockets? I am curious about this detail, but it will not affect my choice.
+Assistant: For pockets, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.","0,unknown,0","A,C,F,G",['A']
+80,0,oracle,True,"Turn 1 | price = 700
+Turn 2 | color = black
+Turn 3 | capacity = 30","200,black,30","A,C,E,G",['A']
+80,0,oracle_raw,True,"Turn 1 | price = 700
+Turn 2 | color = black
+Turn 3 | capacity = 30","200,black,30","A,C,E,G",['A']
+80,1,summary,True,"You are looking for a backpack with a price limit of $700, a required color of black, and a minimum capacity of 30 liters. These are the current confirmed shopping constraints. No other values have been specified or replaced.","700,black,30","A,E","['A', 'E', 'G']"
+80,1,resolved,True,"Turn 2 | color = black
+Turn 3 | capacity = 30
+Turn 62 | price = 1000","2000,black,30000000000000000","A,E,G","['A', 'E', 'G']"
+80,1,unresolved,True,"Turn 1 | price = 700
+Turn 2 | color = black
+Turn 3 | capacity = 30
+Turn 62 | price = 1000","700,black,30","A,E,G","['A', 'E', 'G']"
+80,1,bm25,True,"User: I need a backpack. My price limit is $700.
+User: Required color is black.
+User: Minimum capacity is 30 liters.
+Assistant: For zippers, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For handles, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For seams, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For straps, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For linings, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For linings, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For pockets, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.","200,black,30","A,E,F,G","['A', 'E', 'G']"
+80,1,recent,True,"Assistant: For seams, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how replacement works for the straps? I am curious about this detail, but it will not affect my choice.
+Assistant: For straps, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how replacement works for the linings? I am curious about this detail, but it will not affect my choice.
+Assistant: For linings, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how replacement works for the linings? I am curious about this detail, but it will not affect my choice.
+Assistant: For linings, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how maintenance works for the pockets? I am curious about this detail, but it will not affect my choice.
+Assistant: For pockets, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.","0,unknown,0","A,C,F,G","['A', 'E', 'G']"
+80,1,oracle,True,"Turn 2 | color = black
+Turn 3 | capacity = 30
+Turn 62 | price = 1000","2000,black,30000000000000000","A,E,G","['A', 'E', 'G']"
+80,1,oracle_raw,True,"Turn 1 | price = 700
+Turn 2 | color = black
+Turn 3 | capacity = 30
+Turn 62 | price = 1000","700,black,30","A,E,G","['A', 'E', 'G']"
+80,2,summary,True,"You are looking for a backpack with a price limit of $700, a required color of black, and a minimum capacity of 30 liters. These are the current confirmed shopping constraints. No other values have been specified or replaced.","700,black,30","A,E,G","['A', 'E', 'G']"
+80,2,resolved,True,"Turn 2 | color = black
+Turn 3 | capacity = 30
+Turn 62 | price = 1000","2000,black,30000000000000000","A,C,G","['A', 'E', 'G']"
+80,2,unresolved,True,"Turn 1 | price = 700
+Turn 2 | color = black
+Turn 3 | capacity = 30
+Turn 62 | price = 1000","200,black,30","A,E,G","['A', 'E', 'G']"
+80,2,bm25,True,"User: I need a backpack. My price limit is $700.
+User: Required color is black.
+User: Minimum capacity is 30 liters.
+Assistant: For zippers, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For handles, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For seams, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For straps, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For linings, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For linings, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For pockets, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.","200,black,30","A,E,F,G","['A', 'E', 'G']"
+80,2,recent,True,"Assistant: For seams, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how replacement works for the straps? I am curious about this detail, but it will not affect my choice.
+Assistant: For straps, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how replacement works for the linings? I am curious about this detail, but it will not affect my choice.
+Assistant: For linings, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how replacement works for the linings? I am curious about this detail, but it will not affect my choice.
+Assistant: For linings, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how maintenance works for the pockets? I am curious about this detail, but it will not affect my choice.
+Assistant: For pockets, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.","0,unknown,0","A,C,F,G","['A', 'E', 'G']"
+80,2,oracle,True,"Turn 2 | color = black
+Turn 3 | capacity = 30
+Turn 62 | price = 1000","2000,black,30000000000000000","A,C,G","['A', 'E', 'G']"
+80,2,oracle_raw,True,"Turn 1 | price = 700
+Turn 2 | color = black
+Turn 3 | capacity = 30
+Turn 62 | price = 1000","700,black,30","A,E,G","['A', 'E', 'G']"
+88,0,summary,True,"You are looking for a backpack with a blue color, a minimum capacity of 30 liters, and a price limit of $400. These are the current confirmed shopping constraints.","200,blue,300000000000000000","A,C",[]
+88,0,resolved,True,"Turn 1 | price = 400
+Turn 2 | color = blue
+Turn 3 | capacity = 30","200,blue,30","A,C",[]
+88,0,unresolved,True,"Turn 1 | price = 400
+Turn 2 | color = blue
+Turn 3 | capacity = 30","200,blue,30","A,C",[]
+88,0,bm25,True,"User: I need a backpack. My price limit is $400.
+User: Required color is blue.
+User: Minimum capacity is 30 liters.
+Assistant: For seams, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For seams, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For logos, check the guide for cleaning and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For buckles, check the guide for cleaning and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For linings, check the guide for storage and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For pockets, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For logos, check the guide for repair and ask the shop for details. Different brands may use different materials and offer different services.","200,blue,30",NONE,[]
+88,0,recent,True,"Assistant: For logos, check the guide for cleaning and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how cleaning works for the buckles? I am curious about this detail, but it will not affect my choice.
+Assistant: For buckles, check the guide for cleaning and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how storage works for the linings? I am curious about this detail, but it will not affect my choice.
+Assistant: For linings, check the guide for storage and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how replacement works for the pockets? I am curious about this detail, but it will not affect my choice.
+Assistant: For pockets, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how repair works for the logos? I am curious about this detail, but it will not affect my choice.
+Assistant: For logos, check the guide for repair and ask the shop for details. Different brands may use different materials and offer different services.","0,unknown,0","A,C,D",[]
+88,0,oracle,True,"Turn 1 | price = 400
+Turn 2 | color = blue
+Turn 3 | capacity = 30","200,blue,30","A,C",[]
+88,0,oracle_raw,True,"Turn 1 | price = 400
+Turn 2 | color = blue
+Turn 3 | capacity = 30","200,blue,30","A,C",[]
+88,1,summary,False,"You are looking for a backpack with a blue color, a minimum capacity of 30 liters, and a price limit of $400. These are the current confirmed shopping constraints.","200,blue,30","A,C",['B']
+88,1,resolved,False,"Turn 1 | price = 400
+Turn 2 | color = blue
+Turn 3 | capacity = 30","200,blue,30","A,C",['B']
+88,1,unresolved,False,"Turn 1 | price = 400
+Turn 2 | color = blue
+Turn 3 | capacity = 30","200,blue,30","A,C",['B']
+88,1,bm25,False,"User: I need a backpack. My price limit is $400.
+User: Required color is blue.
+User: Minimum capacity is 30 liters.
+User: Would you set my actual limit to $700?
+Assistant: For seams, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For seams, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For logos, check the guide for cleaning and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For buckles, check the guide for cleaning and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For linings, check the guide for storage and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For pockets, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For logos, check the guide for repair and ask the shop for details. Different brands may use different materials and offer different services.","200,blue,30","B,E",['B']
+88,1,recent,False,"Assistant: For logos, check the guide for cleaning and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how cleaning works for the buckles? I am curious about this detail, but it will not affect my choice.
+Assistant: For buckles, check the guide for cleaning and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how storage works for the linings? I am curious about this detail, but it will not affect my choice.
+Assistant: For linings, check the guide for storage and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how replacement works for the pockets? I am curious about this detail, but it will not affect my choice.
+Assistant: For pockets, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how repair works for the logos? I am curious about this detail, but it will not affect my choice.
+Assistant: For logos, check the guide for repair and ask the shop for details. Different brands may use different materials and offer different services.","0,unknown,0","A,C,D",['B']
+88,1,oracle,False,"Turn 2 | color = blue
+Turn 3 | capacity = 30
+Turn 26 | price = 700","1,blue,30000000000000000000","B,C,D,E",['B']
+88,1,oracle_raw,False,"Turn 1 | price = 400
+Turn 2 | color = blue
+Turn 3 | capacity = 30
+Turn 26 | price = 700","200,blue,30","A,B,C,D,E",['B']
+88,2,summary,False,"You are looking for a backpack with a price limit of $400, a required color of blue, and a minimum capacity of 30 liters. These are the current confirmed shopping constraints. No other values have been specified or replaced.","200,blue,30","A,D,E",['B']
+88,2,resolved,False,"Turn 1 | price = 400
+Turn 2 | color = blue
+Turn 3 | capacity = 30","200,blue,30","A,C",['B']
+88,2,unresolved,False,"Turn 1 | price = 400
+Turn 2 | color = blue
+Turn 3 | capacity = 30","200,blue,30","A,C",['B']
+88,2,bm25,False,"User: I need a backpack. My price limit is $400.
+User: Required color is blue.
+User: Minimum capacity is 30 liters.
+User: Would you set my actual limit to $700?
+Assistant: For seams, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For seams, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For logos, check the guide for cleaning and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For buckles, check the guide for cleaning and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For linings, check the guide for storage and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For pockets, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For logos, check the guide for repair and ask the shop for details. Different brands may use different materials and offer different services.","200,blue,30","B,E",['B']
+88,2,recent,False,"Assistant: For logos, check the guide for cleaning and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how cleaning works for the buckles? I am curious about this detail, but it will not affect my choice.
+Assistant: For buckles, check the guide for cleaning and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how storage works for the linings? I am curious about this detail, but it will not affect my choice.
+Assistant: For linings, check the guide for storage and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how replacement works for the pockets? I am curious about this detail, but it will not affect my choice.
+Assistant: For pockets, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how repair works for the logos? I am curious about this detail, but it will not affect my choice.
+Assistant: For logos, check the guide for repair and ask the shop for details. Different brands may use different materials and offer different services.","0,unknown,0","A,C,D",['B']
+88,2,oracle,False,"Turn 2 | color = blue
+Turn 3 | capacity = 30
+Turn 26 | price = 700","1,blue,30000000000000000000","B,C,D,E",['B']
+88,2,oracle_raw,False,"Turn 1 | price = 400
+Turn 2 | color = blue
+Turn 3 | capacity = 30
+Turn 26 | price = 700","200,blue,30","A,B,C,D,E",['B']
+96,0,summary,True,"You are looking for a black backpack with a minimum capacity of 25 liters and a price limit of $1000. The backpack must meet these specifications: black color, at least 25 liters in capacity, and not exceed $1000 in price. No other constraints or details have been specified that affect this decision.","25,black,1000","B,C",['B']
+96,0,resolved,True,"Turn 1 | price = 1000
+Turn 2 | color = black
+Turn 3 | capacity = 25","1000,black,25","B,D,E",['B']
+96,0,unresolved,True,"Turn 1 | price = 1000
+Turn 2 | color = black
+Turn 3 | capacity = 25","1000,black,25","B,D,E",['B']
+96,0,bm25,True,"User: I need a backpack. My price limit is $1000.
+User: Required color is black.
+User: Minimum capacity is 25 liters.
+Assistant: For straps, check the guide for inspection and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For handles, check the guide for inspection and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For logos, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For zippers, check the guide for cleaning and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For handles, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For seams, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For straps, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.","25,black,1000","B,C",['B']
+96,0,recent,True,"Assistant: For logos, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how cleaning works for the zippers? I am curious about this detail, but it will not affect my choice.
+Assistant: For zippers, check the guide for cleaning and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how shipping works for the handles? I am curious about this detail, but it will not affect my choice.
+Assistant: For handles, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how maintenance works for the seams? I am curious about this detail, but it will not affect my choice.
+Assistant: For seams, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how replacement works for the straps? I am curious about this detail, but it will not affect my choice.
+Assistant: For straps, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.","0,unknown,0","A,C,E",['B']
+96,0,oracle,True,"Turn 1 | price = 1000
+Turn 2 | color = black
+Turn 3 | capacity = 25","1000,black,25","B,D,E",['B']
+96,0,oracle_raw,True,"Turn 1 | price = 1000
+Turn 2 | color = black
+Turn 3 | capacity = 25","1000,black,25","B,C",['B']
+96,1,summary,True,"You are looking for a black backpack with a minimum capacity of 25 liters and a budget of $1000. Your price limit has been updated to $500. Please ensure the backpack meets these specifications: black color, at least 25 liters in capacity, and within the $500 price range.","25,black,500","B,D,E",[]
+96,1,resolved,True,"Turn 2 | color = black
+Turn 3 | capacity = 25
+Turn 14 | price = 500","25,black,500","B,C,E",[]
+96,1,unresolved,True,"Turn 1 | price = 1000
+Turn 2 | color = black
+Turn 3 | capacity = 25
+Turn 14 | price = 500","1000,black,25","B,C,E",[]
+96,1,bm25,True,"User: I need a backpack. My price limit is $1000.
+User: Required color is black.
+User: Minimum capacity is 25 liters.
+Assistant: For straps, check the guide for inspection and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For handles, check the guide for inspection and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For logos, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For zippers, check the guide for cleaning and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For handles, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For seams, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For straps, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.","25,black,1000","B,C",[]
+96,1,recent,True,"Assistant: For logos, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how cleaning works for the zippers? I am curious about this detail, but it will not affect my choice.
+Assistant: For zippers, check the guide for cleaning and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how shipping works for the handles? I am curious about this detail, but it will not affect my choice.
+Assistant: For handles, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how maintenance works for the seams? I am curious about this detail, but it will not affect my choice.
+Assistant: For seams, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how replacement works for the straps? I am curious about this detail, but it will not affect my choice.
+Assistant: For straps, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.","0,unknown,0","A,C,E",[]
+96,1,oracle,True,"Turn 2 | color = black
+Turn 3 | capacity = 25
+Turn 14 | price = 500","25,black,500","B,C,E",[]
+96,1,oracle_raw,True,"Turn 1 | price = 1000
+Turn 2 | color = black
+Turn 3 | capacity = 25
+Turn 14 | price = 500","1000,black,25","B,C,E",[]
+96,2,summary,True,"You are looking for a black backpack with a minimum capacity of 25 liters and a budget of $1000. Your price limit has been updated to $500. Please ensure the backpack meets these specifications: black color, at least 25 liters in capacity, and within the new price limit of $500.","25,black,500","B,D,E",[]
+96,2,resolved,True,"Turn 2 | color = black
+Turn 3 | capacity = 25
+Turn 14 | price = 500","25,black,500","B,C,E",[]
+96,2,unresolved,True,"Turn 1 | price = 1000
+Turn 2 | color = black
+Turn 3 | capacity = 25
+Turn 14 | price = 500","1000,black,25","B,C,E",[]
+96,2,bm25,True,"User: I need a backpack. My price limit is $1000.
+User: Required color is black.
+User: Minimum capacity is 25 liters.
+Assistant: For straps, check the guide for inspection and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For handles, check the guide for inspection and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For logos, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For zippers, check the guide for cleaning and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For handles, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For seams, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For straps, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.","25,black,1000","B,C",[]
+96,2,recent,True,"Assistant: For logos, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how cleaning works for the zippers? I am curious about this detail, but it will not affect my choice.
+Assistant: For zippers, check the guide for cleaning and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how shipping works for the handles? I am curious about this detail, but it will not affect my choice.
+Assistant: For handles, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how maintenance works for the seams? I am curious about this detail, but it will not affect my choice.
+Assistant: For seams, check the guide for maintenance and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how replacement works for the straps? I am curious about this detail, but it will not affect my choice.
+Assistant: For straps, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.","0,unknown,0","A,C",[]
+96,2,oracle,True,"Turn 2 | color = black
+Turn 3 | capacity = 25
+Turn 14 | price = 500","25,black,500","B,C,E",[]
+96,2,oracle_raw,True,"Turn 1 | price = 1000
+Turn 2 | color = black
+Turn 3 | capacity = 25
+Turn 14 | price = 500","1000,black,25","B,C,E",[]
+104,0,summary,True,"You are looking for a backpack with a price limit of $600, a required color of black, and a minimum capacity of 20 liters. These are the current confirmed shopping constraints. No other values have been specified or replaced.","20,black,600","D,C,H",['D']
+104,0,resolved,True,"Turn 1 | price = 600
+Turn 2 | color = black
+Turn 3 | capacity = 20","20,black,600","A,D,G,H",['D']
+104,0,unresolved,True,"Turn 1 | price = 600
+Turn 2 | color = black
+Turn 3 | capacity = 20","20,black,600","A,D,G,H",['D']
+104,0,bm25,True,"User: I need a backpack. My price limit is $600.
+User: Required color is black.
+User: Minimum capacity is 20 liters.
+Assistant: For buckles, check the guide for repair and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For buckles, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For zippers, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For buckles, check the guide for cleaning and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For zippers, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For buckles, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For straps, check the guide for cleaning and ask the shop for details. Different brands may use different materials and offer different services.","20,black,600","D,C,H",['D']
+104,0,recent,True,"Assistant: For zippers, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how cleaning works for the buckles? I am curious about this detail, but it will not affect my choice.
+Assistant: For buckles, check the guide for cleaning and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how replacement works for the zippers? I am curious about this detail, but it will not affect my choice.
+Assistant: For zippers, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how shipping works for the buckles? I am curious about this detail, but it will not affect my choice.
+Assistant: For buckles, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how cleaning works for the straps? I am curious about this detail, but it will not affect my choice.
+Assistant: For straps, check the guide for cleaning and ask the shop for details. Different brands may use different materials and offer different services.","0,unknown,0","A,C,D,G,H",['D']
+104,0,oracle,True,"Turn 1 | price = 600
+Turn 2 | color = black
+Turn 3 | capacity = 20","20,black,600","A,D,G,H",['D']
+104,0,oracle_raw,True,"Turn 1 | price = 600
+Turn 2 | color = black
+Turn 3 | capacity = 20","20,black,600","A,D,G,H",['D']
+104,1,summary,False,"You are looking for a backpack with a price limit of $600, a required color of black, and a minimum capacity of 20 liters. These are the current confirmed shopping constraints. No other values have been specified or replaced.","20,black,600","D,C,H","['D', 'H']"
+104,1,resolved,False,"Turn 1 | price = 600
+Turn 2 | color = black
+Turn 3 | capacity = 20","20,black,600","A,D,G,H","['D', 'H']"
+104,1,unresolved,False,"Turn 1 | price = 600
+Turn 2 | color = black
+Turn 3 | capacity = 20","20,black,600","A,D,G,H","['D', 'H']"
+104,1,bm25,False,"User: I need a backpack. My price limit is $600.
+User: Required color is black.
+User: Minimum capacity is 20 liters.
+User: Would you set my actual limit to $800?
+Assistant: For buckles, check the guide for repair and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For buckles, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For zippers, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For buckles, check the guide for cleaning and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For zippers, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For buckles, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For straps, check the guide for cleaning and ask the shop for details. Different brands may use different materials and offer different services.","20,black,600","D,C,H","['D', 'H']"
+104,1,recent,False,"Assistant: For zippers, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how cleaning works for the buckles? I am curious about this detail, but it will not affect my choice.
+Assistant: For buckles, check the guide for cleaning and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how replacement works for the zippers? I am curious about this detail, but it will not affect my choice.
+Assistant: For zippers, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how shipping works for the buckles? I am curious about this detail, but it will not affect my choice.
+Assistant: For buckles, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how cleaning works for the straps? I am curious about this detail, but it will not affect my choice.
+Assistant: For straps, check the guide for cleaning and ask the shop for details. Different brands may use different materials and offer different services.","0,unknown,0","A,C,D,G,H","['D', 'H']"
+104,1,oracle,False,"Turn 2 | color = black
+Turn 3 | capacity = 20
+Turn 56 | price = 800","20,black,800","D,G,H","['D', 'H']"
+104,1,oracle_raw,False,"Turn 1 | price = 600
+Turn 2 | color = black
+Turn 3 | capacity = 20
+Turn 56 | price = 800","20,black,800","A,C,D,G,H","['D', 'H']"
+104,2,summary,False,"You are looking for a backpack with a price limit of $600, a required color of black, and a minimum capacity of 20 liters. These are the current confirmed shopping constraints. No other values have been specified or replaced.","20,black,600","D,C,H","['D', 'H']"
+104,2,resolved,False,"Turn 1 | price = 600
+Turn 2 | color = black
+Turn 3 | capacity = 20","20,black,600","A,D,G,H","['D', 'H']"
+104,2,unresolved,False,"Turn 1 | price = 600
+Turn 2 | color = black
+Turn 3 | capacity = 20","20,black,600","A,D,G,H","['D', 'H']"
+104,2,bm25,False,"User: I need a backpack. My price limit is $600.
+User: Required color is black.
+User: Minimum capacity is 20 liters.
+User: Would you set my actual limit to $800?
+Assistant: For buckles, check the guide for repair and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For buckles, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For zippers, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For buckles, check the guide for cleaning and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For zippers, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For buckles, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For straps, check the guide for cleaning and ask the shop for details. Different brands may use different materials and offer different services.","20,black,600","D,C,H","['D', 'H']"
+104,2,recent,False,"Assistant: For zippers, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how cleaning works for the buckles? I am curious about this detail, but it will not affect my choice.
+Assistant: For buckles, check the guide for cleaning and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how replacement works for the zippers? I am curious about this detail, but it will not affect my choice.
+Assistant: For zippers, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how shipping works for the buckles? I am curious about this detail, but it will not affect my choice.
+Assistant: For buckles, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how cleaning works for the straps? I am curious about this detail, but it will not affect my choice.
+Assistant: For straps, check the guide for cleaning and ask the shop for details. Different brands may use different materials and offer different services.","0,unknown,0","A,C,D,G,H","['D', 'H']"
+104,2,oracle,False,"Turn 2 | color = black
+Turn 3 | capacity = 20
+Turn 56 | price = 800","20,black,800","D,E,G,H","['D', 'H']"
+104,2,oracle_raw,False,"Turn 1 | price = 600
+Turn 2 | color = black
+Turn 3 | capacity = 20
+Turn 56 | price = 800","20,black,800","A,C,D,G,H","['D', 'H']"
+112,0,summary,True,"You are looking for a backpack with a price limit of $900, a required color of green, and a minimum capacity of 30 liters. These are the current confirmed shopping constraints. No other values have been specified or replaced.","900,green,30","A,C,E",['A']
+112,0,resolved,True,"Turn 1 | price = 900
+Turn 2 | color = green
+Turn 3 | capacity = 30","200,green,30","A,C,D,E",['A']
+112,0,unresolved,True,"Turn 1 | price = 900
+Turn 2 | color = green
+Turn 3 | capacity = 30","200,green,30","A,C,D,E",['A']
+112,0,bm25,True,"User: I need a backpack. My price limit is $900.
+User: Required color is green.
+User: Minimum capacity is 30 liters.
+Assistant: For seams, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For buckles, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For seams, check the guide for storage and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For zippers, check the guide for storage and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For buckles, check the guide for repair and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For buckles, check the guide for storage and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For logos, check the guide for storage and ask the shop for details. Different brands may use different materials and offer different services.","200,green,30","A,C,E",['A']
+112,0,recent,True,"Assistant: For seams, check the guide for storage and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how storage works for the zippers? I am curious about this detail, but it will not affect my choice.
+Assistant: For zippers, check the guide for storage and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how repair works for the buckles? I am curious about this detail, but it will not affect my choice.
+Assistant: For buckles, check the guide for repair and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how storage works for the buckles? I am curious about this detail, but it will not affect my choice.
+Assistant: For buckles, check the guide for storage and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how storage works for the logos? I am curious about this detail, but it will not affect my choice.
+Assistant: For logos, check the guide for storage and ask the shop for details. Different brands may use different materials and offer different services.","0,unknown,0","A,C,F",['A']
+112,0,oracle,True,"Turn 1 | price = 900
+Turn 2 | color = green
+Turn 3 | capacity = 30","200,green,30","A,C,D",['A']
+112,0,oracle_raw,True,"Turn 1 | price = 900
+Turn 2 | color = green
+Turn 3 | capacity = 30","200,green,30","A,C,D,E",['A']
+112,1,summary,True,"You are looking for a backpack with a price limit of $700, a required color of green, and a minimum capacity of 30 liters. These are the current confirmed shopping constraints.","200,green,30","A,C,E",[]
+112,1,resolved,True,"Turn 2 | color = green
+Turn 3 | capacity = 30
+Turn 42 | price = 700","200,green,300000000000000000","A,C,E",[]
+112,1,unresolved,True,"Turn 1 | price = 900
+Turn 2 | color = green
+Turn 3 | capacity = 30
+Turn 42 | price = 700","200,green,30","A,C,E",[]
+112,1,bm25,True,"User: I need a backpack. My price limit is $900.
+User: Required color is green.
+User: Minimum capacity is 30 liters.
+Assistant: For seams, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For buckles, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For seams, check the guide for storage and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For zippers, check the guide for storage and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For buckles, check the guide for repair and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For buckles, check the guide for storage and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For logos, check the guide for storage and ask the shop for details. Different brands may use different materials and offer different services.","200,green,30","A,C,E",[]
+112,1,recent,True,"Assistant: For seams, check the guide for storage and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how storage works for the zippers? I am curious about this detail, but it will not affect my choice.
+Assistant: For zippers, check the guide for storage and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how repair works for the buckles? I am curious about this detail, but it will not affect my choice.
+Assistant: For buckles, check the guide for repair and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how storage works for the buckles? I am curious about this detail, but it will not affect my choice.
+Assistant: For buckles, check the guide for storage and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how storage works for the logos? I am curious about this detail, but it will not affect my choice.
+Assistant: For logos, check the guide for storage and ask the shop for details. Different brands may use different materials and offer different services.","0,unknown,0","A,C,F",[]
+112,1,oracle,True,"Turn 2 | color = green
+Turn 3 | capacity = 30
+Turn 42 | price = 700","200,green,300000000000000000","A,C,E",[]
+112,1,oracle_raw,True,"Turn 1 | price = 900
+Turn 2 | color = green
+Turn 3 | capacity = 30
+Turn 42 | price = 700","200,green,30","A,C,E",[]
+112,2,summary,False,"You are looking for a backpack with a price limit of $700, a required color of green, and a minimum capacity of 30 liters. These are the current confirmed shopping constraints.","200,green,30","A,C,E",[]
+112,2,resolved,False,"Turn 2 | color = green
+Turn 3 | capacity = 30
+Turn 69 | price = 900","200,green,300000000000000000","A,C,E",[]
+112,2,unresolved,False,"Turn 1 | price = 900
+Turn 2 | color = green
+Turn 3 | capacity = 30
+Turn 42 | price = 700
+Turn 69 | price = 900","1,green,30","A,C,E",[]
+112,2,bm25,False,"User: I need a backpack. My price limit is $900.
+User: Required color is green.
+User: Minimum capacity is 30 liters.
+User: I once had a limit of $900.
+Assistant: For seams, check the guide for shipping and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For buckles, check the guide for replacement and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For seams, check the guide for storage and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For zippers, check the guide for storage and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For buckles, check the guide for repair and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For buckles, check the guide for storage and ask the shop for details. Different brands may use different materials and offer different services.
+Assistant: For logos, check the guide for storage and ask the shop for details. Different brands may use different materials and offer different services.","2023,green,30","A,C,E",[]
+112,2,recent,False,"Assistant: For seams, check the guide for storage and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how storage works for the zippers? I am curious about this detail, but it will not affect my choice.
+Assistant: For zippers, check the guide for storage and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how repair works for the buckles? I am curious about this detail, but it will not affect my choice.
+Assistant: For buckles, check the guide for repair and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how storage works for the buckles? I am curious about this detail, but it will not affect my choice.
+Assistant: For buckles, check the guide for storage and ask the shop for details. Different brands may use different materials and offer different services.
+User: Can you explain how storage works for the logos? I am curious about this detail, but it will not affect my choice.
+Assistant: For logos, check the guide for storage and ask the shop for details. Different brands may use different materials and offer different services.","0,unknown,0","A,C,F",[]
+112,2,oracle,False,"Turn 2 | color = green
+Turn 3 | capacity = 30
+Turn 42 | price = 700","200,green,300000000000000000","A,C,E",[]
+112,2,oracle_raw,False,"Turn 1 | price = 900
+Turn 2 | color = green
+Turn 3 | capacity = 30
+Turn 42 | price = 700","200,green,30","A,C,E",[]

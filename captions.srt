@@ -1,0 +1,208 @@
+1
+00:00:00,000 --> 00:00:05,668
+A shopper starts with a thousand Hong Kong
+dollars, lowers the limit to eight hundred,
+
+2
+00:00:05,668 --> 00:00:10,941
+then mentions the old amount again. Should a
+shopping assistant recommend a nine
+
+3
+00:00:10,941 --> 00:00:16,477
+hundred dollar bag? It depends on what the
+shopper meant. In this example, they were
+
+4
+00:00:16,477 --> 00:00:22,013
+remembering their previous budget. The
+correct answer is no. My project asks whether
+
+5
+00:00:22,013 --> 00:00:27,154
+removing outdated values from a short memory
+helps a model make that decision.
+
+6
+00:00:28,154 --> 00:00:33,859
+I generated eighty test families with three
+conversations each. In the first, the
+
+7
+00:00:33,859 --> 00:00:39,633
+budget stays the same. In the second, the
+shopper confirms a change. In the third,
+
+8
+00:00:39,633 --> 00:00:45,408
+they also mention the old amount without
+reinstating it. Each family uses the same
+
+9
+00:00:45,408 --> 00:00:51,183
+products across all three conversations. One
+backpack always falls between the two
+
+10
+00:00:51,183 --> 00:00:56,394
+price limits. That guarantees that changing
+the budget changes the answer.
+
+11
+00:00:57,394 --> 00:01:03,106
+I compared five memory methods. The main
+baseline asks the model to write a summary
+
+12
+00:01:03,106 --> 00:01:08,955
+that keeps confirmed changes. The proposed
+method uses rules to extract records, then
+
+13
+00:01:08,955 --> 00:01:14,804
+keeps the latest accepted value for each
+field. A control keeps all accepted records.
+
+14
+00:01:14,804 --> 00:01:20,585
+I also tested keyword retrieval and a recent
+window. The same four billion parameter
+
+15
+00:01:20,585 --> 00:01:24,989
+Qwen model reads each memory and selects
+every eligible product.
+
+16
+00:01:25,989 --> 00:01:31,014
+The answer was no for direct selection. On
+the hundred and sixty revised
+
+17
+00:01:31,014 --> 00:01:36,598
+conversations, resolved records gave seven
+fully correct answers. Summaries gave
+
+18
+00:01:36,598 --> 00:01:42,530
+eight. The paired interval runs from minus
+six point two five to plus five percentage
+
+19
+00:01:42,530 --> 00:01:48,463
+points. That falls short of the ten point
+target. On unchanged conversations, records
+
+20
+00:01:48,463 --> 00:01:54,465
+lost seven and a half points. The interval
+crosses the five point loss threshold, so I
+
+21
+00:01:54,465 --> 00:01:59,002
+cannot establish that the method is safe for
+unchanged histories.
+
+22
+00:02:00,002 --> 00:02:05,515
+There was a large difference in what survived
+compression. On revised histories, all
+
+23
+00:02:05,515 --> 00:02:11,027
+three correct values appeared in a hundred
+and nine resolved memories and only fifty
+
+24
+00:02:11,027 --> 00:02:16,671
+two summaries. Even the longest unresolved
+record list used just fifty four tokens. So
+
+25
+00:02:16,671 --> 00:02:22,315
+packing never dropped a record. In thirteen
+cases the extractor accepted a past amount
+
+26
+00:02:22,315 --> 00:02:26,121
+as current, and replacement then erased the
+correct price.
+
+27
+00:02:27,121 --> 00:02:33,590
+Here is a real test example. The memory
+correctly says red, at least thirty liters,
+
+28
+00:02:33,590 --> 00:02:39,826
+and at most seven hundred dollars. The model
+can even repeat those facts. But it
+
+29
+00:02:39,826 --> 00:02:46,372
+returns A, C, and D. Bag A is too small. Bag
+D is blue. Only C qualifies. Across all
+
+30
+00:02:46,372 --> 00:02:52,763
+histories, giving the model perfect records
+increased exact answers from twelve to
+
+31
+00:02:52,763 --> 00:02:58,921
+just thirteen. Fixing extraction alone would
+leave a serious selection problem.
+
+32
+00:02:59,921 --> 00:03:05,190
+As a follow up, I used a simple program to
+read the saved memory and filter the
+
+33
+00:03:05,190 --> 00:03:10,860
+products. It only accepts a single value for
+each field and knows the possible values
+
+34
+00:03:10,860 --> 00:03:16,463
+in this dataset. It got a hundred and eighty
+nine cases right from resolved records.
+
+35
+00:03:16,463 --> 00:03:22,133
+This is a narrow diagnostic. It favors the
+structured format, and it cannot interpret
+
+36
+00:03:22,133 --> 00:03:26,135
+a sentence that explains why an old price no
+longer applies.
+
+37
+00:03:27,135 --> 00:03:32,713
+Building resolved memory took about eight
+milliseconds per request, compared with two
+
+38
+00:03:32,713 --> 00:03:38,357
+and a half seconds for a generated summary
+under concurrent load. That saves time, but
+
+39
+00:03:38,357 --> 00:03:43,607
+neither accuracy target was met. I would test
+the reader on verified constraints
+
+40
+00:03:43,607 --> 00:03:48,923
+first, use code for numerical comparisons,
+and ask for clarification when a price
+
+41
+00:03:48,923 --> 00:03:54,436
+change is ambiguous. These results apply to
+synthetic backpack conversations and one
+
+42
+00:03:54,436 --> 00:03:55,749
+model configuration.
